@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What should an upgrade cost? · Bolster Entertainment</title>
+  <meta name="description" content="Six cost patterns for incremental game upgrades, ranked from safest to riskiest, ending with the risky one I built my game around: making players spend their own multipliers.">
+  <meta name="theme-color" content="#0c151d">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand panel" href="../../index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="#f0a83c" stroke="#3a1f08" stroke-width="1.6" stroke-linejoin="round" d="M7 4h4v3h3V4h4v3h3V4h4v7l-3 3v12l3 3H7l3-3V14l-3-3z"/><path fill="#3a1f08" d="M14 20a2 2 0 0 1 4 0v6h-4z"/></svg>Bolster Entertainment</a>
+    <nav class="tabs panel" aria-label="Main">
+      <a href="../../index.html">Home</a>
+      <a href="../../games/vitae-ascensus/index.html">Vitae Ascensus</a>
+      <a href="../../games/starburst-incremental/index.html">StarBurst Incremental</a>
+      <a href="../../blog/index.html" aria-current="page">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap narrow">
+      <p class="crumbs"><a href="../../index.html">Home</a> / <a href="../../blog/index.html">Blog</a></p>
+      <article class="card article accent-rose">
+        <div class="label">Incremental game design</div>
+        <h1>What should an upgrade cost?</h1>
+        <div class="meta"><time datetime="2026-11-05">5 November 2026</time><span>By Bolster Entertainment</span></div>
+        <a class="video-link" href="#" aria-label="Watch this video on YouTube">
+          <div class="placeholder"></div>
+          <div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span></div>
+        </a>
+<p>Let's see if you can answer this. You have 5 generators chained in a row that produce your score, and you have 60 Helium. Helium multiplies the output of the first generator, so it is now 60 times more powerful. By spending 50 Helium you could double the output of each generator. Do you buy this upgrade?</p>
+<p>Yes! 2 to the power of 5 is 32, so your output is multiplied by 32, while losing the Helium only divides it by 6. Overall, a win.</p>
+<p>Now answer again at 51 Helium. This time it's a resounding no: your Helium boost is divided by 51, which cancels out the ×32. Most incremental games would never build a system like this, because it risks losing power on an upgrade. I took that risk in my game, and by the end of this post you'll know how I made it work.</p>
+<p>Which brings us to the question: what should an upgrade cost?</p>
+<h2>Why cost matters</h2>
+<p>A large part of the fun of incremental games is picking an upgrade, predicting how it will impact the game, and then observing the difference. Casual players are happy to just make progress, but a significant group, the optimizers, want to find the best path. They constantly form theories about your upgrades and test them in game, and the difference in cost between upgrades is a big part of that.</p>
+<p>Here are six cost patterns, ranked from safest to riskiest, and what each one really costs the player.</p>
+<h2>1. The obviously good boost</h2>
+<p>A cheap upgrade that can easily be bought after the first reset. It is the obvious best choice and guarantees a faster or more convenient next run. You put it there because you want every player to have it, so there isn't really a choice. Personally I'd rather use an instant unlock for that, but it's a perfectly valid option if you don't want to build unlocks at all.</p>
+<h2>2. To save or not to save</h2>
+<p>Two upgrades: a cheap one with a small boost and an expensive one with a much stronger boost. Do I buy the cheap one now and use it to earn currency faster, or save up and trust that this gets me to owning both sooner?</p>
+<p>Long-term players feel they earned their payoff. Short-term players get their boost right away and are happy. In a new run they might rethink their strategy, or keep going the way they like. Either way, the choice is significant and supports different play styles.</p>
+<h2>3. Taste</h2>
+<p>Upgrades that boost a specific part of a prestige run. One speeds up the early part, the other the late part. Every player eventually wants both, so the real question is which to buy first, and the cost is working harder on the part you didn't pick. A player who finds the start tedious grabs the early one; one who dislikes the end of a layer grabs the other. Both end in the same place, but each player gets there the way they enjoy most.</p>
+<h2>4. Insight</h2>
+<p>Here the player reaches the same goal for less currency if they understand the system. Add many highly specific upgrades that let the player pick out exactly which aspect of the game to improve. That's fun for players who like to isolate parts of a game and work out how they affect the whole.</p>
+<p>It gets extra interesting with challenge runs. An upgrade's value changes once the player starts a challenge, forcing a new cost analysis. You can even price an upgrade high so players pass on it at first, until a challenge makes them remember it and see it as the missing puzzle piece. That rewards understanding.</p>
+<h2>5. The other option</h2>
+<p>So far the player eventually gets everything. With an exclusive upgrade line, choosing one line means losing the other. One line boosts active play and the other passive play, or one gives quality of life and the other raw power. The choice feels more significant, and in the next reset the player can try the other style, which adds replayability.</p>
+<h2>6. Your own power</h2>
+<p>So far you've exchanged currency, time, taste, insight or options for power. What if you exchange power for power? Make the currency itself give a substantial boost, so buying an upgrade removes that boost. That is the Helium question from the start. If the currency is a multiplier, buying an upgrade right away might not be a good idea.</p>
+<p>You don't see this often, and for good reason: it's tricky. Many players just want steady progress, and if their power drops after a purchase they might quit.</p>
+<h2>How I made it work</h2>
+<p>I was a bit tired of currencies just being something you collect and spend, so I made a radical decision: players spend their multipliers to get upgrades.</p>
+<p>You generate Hydrogen with linked generators, automatically. A Core Fusion resets your Hydrogen and gives you Helium, Carbon, Oxygen or Neon. Each of these multiplies one of your generators and is also the currency for the Core Fusion upgrade tree. So an upgrade that doubles every generator becomes an optimization question: the same question I asked you at the start.</p>
+<p>Testing showed two problems:</p>
+<ul><li><strong>Loss aversion.</strong> Buying an upgrade only to find your power went down is very frustrating. This hit the casual players.</li><li><strong>Stacking.</strong> Instead of doing the mental math, some players saved the currency over many runs, turning a fun optimization puzzle into a boring grind.</li></ul>
+<p>The easy fix is to throw the mechanic out and do what everyone else does. But I had already borrowed the generator concept from Antimatter Dimensions, and if I was going to be proud of what I made, my prestige mechanics had to be different.</p>
+<p>So I added one rule: <strong>Core Fusion currency doesn't stack, it overwrites your current amount every time.</strong> That stopped stacking, and it also defused loss aversion: players could spend right before their next Core Fusion, making the upgrade effectively free because the currency was about to be replaced anyway. Casual players got a clear casual path, and because spending at the start of a run can still be optimal, optimizers got a path to greater efficiency.</p>
+<p>A bonus: later layers can boost the player by changing this mechanic. Later in the game, buying an upgrade no longer subtracts from your multiplier, so you keep both. That's a much more interesting boost than a bigger number.</p>
+<p>The risk paid off. At release, reviews said things like "Once it clicks, it becomes really great", which told me the mechanic worked even though it was different from what people were used to.</p>
+<h2>Recap</h2>
+<p>We climbed the ladder from paying with simple currency, to time, taste, insight, the other option, and finally your own power.</p>
+<blockquote>You can experiment quite a bit with costs, as long as you respect the goals and needs of your target audience and are willing to adapt to them.</blockquote>
+<p>Would you ever make your players spend their multipliers? Let me know in the comments on the video.</p>
+        <p style="margin-top:28px"><a class="btn accent-red" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch the video on YouTube</a></p>
+      </article>
+      <section class="card accent-purple">
+        <div class="card-head"><img class="card-icon" src="../../assets/img/starburst/icon.png" alt="" width="40" height="40"><h2>See if I know what I'm talking about</h2></div>
+        <p>Every lesson in these posts was learned while making StarBurst Incremental. Try it for yourself.</p>
+        <p style="margin-top:16px"><a class="btn accent-purple" href="../../games/starburst-incremental/index.html">StarBurst Incremental <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </section>
+      <div class="post-nav"><a class="btn ghost accent-blue" href="../../blog/what-should-an-upgrade-get-you/index.html">&larr; What should an upgrade get you?</a><a class="btn ghost accent-blue" href="../../blog/how-do-you-structure-a-prestige-layer/index.html">How do you structure a prestige layer? &rarr;</a></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="panel">
+      <span>&copy; 2026 Bolster Entertainment</span>
+      <nav aria-label="Footer">
+        <a href="../../privacy/index.html">Privacy policies</a>
+        <a href="#">YouTube</a>
+        <a href="../../blog/index.html">Blog</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

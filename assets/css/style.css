@@ -292,7 +292,8 @@ main { flex: 1; padding-bottom: 56px; }
 }
 .hero .display { font-size: clamp(36px, 8vw, 72px); }
 .hero p {
-  max-width: 620px;
+  max-width: 900px;
+  text-wrap: balance;
   margin: 18px auto 0;
   color: var(--navy-text);
   font-size: 19px;

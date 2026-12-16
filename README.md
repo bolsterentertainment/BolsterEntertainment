@@ -1,6 +1,9 @@
 # Bolster Entertainment website
 
-Plain HTML and CSS, served by GitHub Pages. There is no build step: open `index.html` in a browser to preview.
+Plain HTML and CSS, served by GitHub Pages at https://bolsterentertainment.com. There is no build step.
+
+To preview locally, run `python -m http.server 8000` in this folder and open http://localhost:8000. Links point to
+folders (`games/starburst-incremental/`, not `.../index.html`), so opening the files straight from disk won't follow them.
 
 ## Pages
 

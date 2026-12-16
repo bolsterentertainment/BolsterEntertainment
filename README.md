@@ -28,13 +28,13 @@ All links are relative, so the site works both at `https://<user>.github.io/<rep
 - Vitae Ascensus trailers (PC and mobile) and mobile screenshots ("coming soon" for now)
 - The video for "How do you structure a prestige layer?" (the post shows "video coming soon")
 - The YouTube channel link (the footer link is hidden until there is one)
-- Vitae Ascensus privacy policies (listed as "coming soon")
+- Vitae Ascensus privacy policies and data deletion instructions (listed as "coming soon")
 
 ## Privacy policies
 
-The StarBurst Incremental policies are word-for-word copies of the ones on starburstidle.com
-(`steam-privacy-policy.html`, `index.html` for Google Play and `ios-privacy-policy.html` in the StarBurstIdle repo).
-When one of those changes, update the copy here too.
+The StarBurst Incremental privacy policies and data deletion instructions on this site are the current versions.
+They started as copies of the pages on starburstidle.com (the StarBurstIdle repo), with Tenjin removed, and this site
+replaces that one. The data deletion instructions are at `privacy/starburst-incremental/<google-play|app-store>/delete-data/`.
 
 ## Videos
 

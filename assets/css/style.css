@@ -588,6 +588,7 @@ a.store:hover { transform: translateY(-2px); }
 .policy h2 { font-size: 21px; margin: 30px 0 8px; }
 .policy p { margin: 0 0 14px; }
 .policy ul { margin: 0 0 14px; padding-left: 22px; }
+.policy .kbd { background: var(--parch-3); padding: 1px 6px; border-radius: 4px; font-family: ui-monospace, Consolas, monospace; font-size: .9em; white-space: nowrap; }
 .policy h3 { font-size: 18px; margin: 20px 0 6px; }
 .policy ol { margin: 0 0 14px; padding-left: 26px; }
 .policy li { margin-bottom: 6px; }

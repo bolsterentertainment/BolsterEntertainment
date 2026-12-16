@@ -24,7 +24,7 @@ All links are relative, so the site works both at `https://<user>.github.io/<rep
 
 ## Still placeholder
 
-- Store links: Google Play and App Store for StarBurst Incremental, and all three for Vitae Ascensus (shown as tiles without a link)
+- Store links for Vitae Ascensus (shown as "Coming soon" tiles without a link)
 - Vitae Ascensus trailers (PC and mobile) and mobile screenshots ("coming soon" for now)
 - The video for "How do you structure a prestige layer?" (the post shows "video coming soon")
 - The YouTube channel link (the footer link is hidden until there is one)

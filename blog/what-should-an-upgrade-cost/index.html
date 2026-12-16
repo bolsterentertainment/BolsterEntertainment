@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0c151d">
   <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/video.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -27,46 +28,53 @@
         <div class="label">Incremental game design</div>
         <h1>What should an upgrade cost?</h1>
         <div class="meta"><time datetime="2026-11-05">5 November 2026</time><span>By Bolster Entertainment</span></div>
-        <a class="video-link" href="#" aria-label="Watch this video on YouTube">
-          <div class="placeholder"></div>
-          <div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span></div>
-        </a>
+        <a class="video-embed yt" href="https://www.youtube.com/watch?v=4bFJYaOv0Uw" data-yt="4bFJYaOv0Uw" data-title="What should an upgrade cost?" aria-label="Play What should an upgrade cost?"><img src="https://i.ytimg.com/vi/4bFJYaOv0Uw/hqdefault.jpg" alt="" loading="lazy"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span></a>
 <p>Let's see if you can answer this. You have 5 generators chained in a row that produce your score, and you have 60 Helium. Helium multiplies the output of the first generator, so it is now 60 times more powerful. By spending 50 Helium you could double the output of each generator. Do you buy this upgrade?</p>
 <p>Yes! 2 to the power of 5 is 32, so your output is multiplied by 32, while losing the Helium only divides it by 6. Overall, a win.</p>
+<figure class="post-fig" id="fig-helium-60"><a href="#lb-helium-60"><img src="../../assets/img/blog/what-should-an-upgrade-cost/helium-60.jpg" alt="At 60 Helium: the upgrade gives ×32 and spending the Helium only costs ÷6." width="1280" height="720" loading="lazy"></a><figcaption>At 60 Helium: the upgrade gives ×32 and spending the Helium only costs ÷6.</figcaption></figure>
 <p>Now answer again at 51 Helium. This time it's a resounding no: your Helium boost is divided by 51, which cancels out the ×32. Most incremental games would never build a system like this, because it risks losing power on an upgrade. I took that risk in my game, and by the end of this post you'll know how I made it work.</p>
+<figure class="post-fig" id="fig-helium-51"><a href="#lb-helium-51"><img src="../../assets/img/blog/what-should-an-upgrade-cost/helium-51.jpg" alt="At 51 Helium the same upgrade leaves you slower than before." width="1280" height="720" loading="lazy"></a><figcaption>At 51 Helium the same upgrade leaves you slower than before.</figcaption></figure>
 <p>Which brings us to the question: what should an upgrade cost?</p>
 <h2>Why cost matters</h2>
 <p>A large part of the fun of incremental games is picking an upgrade, predicting how it will impact the game, and then observing the difference. Casual players are happy to just make progress, but a significant group, the optimizers, want to find the best path. They constantly form theories about your upgrades and test them in game, and the difference in cost between upgrades is a big part of that.</p>
 <p>Here are six cost patterns, ranked from safest to riskiest, and what each one really costs the player.</p>
+<figure class="post-fig" id="fig-cost-ladder"><a href="#lb-cost-ladder"><img src="../../assets/img/blog/what-should-an-upgrade-cost/cost-ladder.jpg" alt="Six ways to pay for an upgrade, from safest to riskiest." width="1280" height="720" loading="lazy"></a><figcaption>Six ways to pay for an upgrade, from safest to riskiest.</figcaption></figure>
 <h2>1. The obviously good boost</h2>
 <p>A cheap upgrade that can easily be bought after the first reset. It is the obvious best choice and guarantees a faster or more convenient next run. You put it there because you want every player to have it, so there isn't really a choice. Personally I'd rather use an instant unlock for that, but it's a perfectly valid option if you don't want to build unlocks at all.</p>
 <h2>2. To save or not to save</h2>
 <p>Two upgrades: a cheap one with a small boost and an expensive one with a much stronger boost. Do I buy the cheap one now and use it to earn currency faster, or save up and trust that this gets me to owning both sooner?</p>
 <p>Long-term players feel they earned their payoff. Short-term players get their boost right away and are happy. In a new run they might rethink their strategy, or keep going the way they like. Either way, the choice is significant and supports different play styles.</p>
+<figure class="post-fig" id="fig-save-or-not"><a href="#lb-save-or-not"><img src="../../assets/img/blog/what-should-an-upgrade-cost/save-or-not.jpg" alt="Buy the small boost first, or save up for the big one?" width="1280" height="720" loading="lazy"></a><figcaption>Buy the small boost first, or save up for the big one?</figcaption></figure>
 <h2>3. Taste</h2>
 <p>Upgrades that boost a specific part of a prestige run. One speeds up the early part, the other the late part. Every player eventually wants both, so the real question is which to buy first, and the cost is working harder on the part you didn't pick. A player who finds the start tedious grabs the early one; one who dislikes the end of a layer grabs the other. Both end in the same place, but each player gets there the way they enjoy most.</p>
+<figure class="post-fig" id="fig-early-late"><a href="#lb-early-late"><img src="../../assets/img/blog/what-should-an-upgrade-cost/early-late.jpg" alt="An early boost and a late boost: every player buys both, in their own order." width="1280" height="720" loading="lazy"></a><figcaption>An early boost and a late boost: every player buys both, in their own order.</figcaption></figure>
 <h2>4. Insight</h2>
 <p>Here the player reaches the same goal for less currency if they understand the system. Add many highly specific upgrades that let the player pick out exactly which aspect of the game to improve. That's fun for players who like to isolate parts of a game and work out how they affect the whole.</p>
 <p>It gets extra interesting with challenge runs. An upgrade's value changes once the player starts a challenge, forcing a new cost analysis. You can even price an upgrade high so players pass on it at first, until a challenge makes them remember it and see it as the missing puzzle piece. That rewards understanding.</p>
+<figure class="post-fig" id="fig-insight-challenges"><a href="#lb-insight-challenges"><img src="../../assets/img/blog/what-should-an-upgrade-cost/insight-challenges.jpg" alt="A challenge can turn a passed-over upgrade into the missing puzzle piece." width="1280" height="720" loading="lazy"></a><figcaption>A challenge can turn a passed-over upgrade into the missing puzzle piece.</figcaption></figure>
 <h2>5. The other option</h2>
 <p>So far the player eventually gets everything. With an exclusive upgrade line, choosing one line means losing the other. One line boosts active play and the other passive play, or one gives quality of life and the other raw power. The choice feels more significant, and in the next reset the player can try the other style, which adds replayability.</p>
+<figure class="post-fig" id="fig-exclusive-line"><a href="#lb-exclusive-line"><img src="../../assets/img/blog/what-should-an-upgrade-cost/exclusive-line.jpg" alt="Pick one line of upgrades and the other one locks." width="1280" height="720" loading="lazy"></a><figcaption>Pick one line of upgrades and the other one locks.</figcaption></figure>
 <h2>6. Your own power</h2>
 <p>So far you've exchanged currency, time, taste, insight or options for power. What if you exchange power for power? Make the currency itself give a substantial boost, so buying an upgrade removes that boost. That is the Helium question from the start. If the currency is a multiplier, buying an upgrade right away might not be a good idea.</p>
 <p>You don't see this often, and for good reason: it's tricky. Many players just want steady progress, and if their power drops after a purchase they might quit.</p>
+<figure class="post-fig" id="fig-losing-power"><a href="#lb-losing-power"><img src="../../assets/img/blog/what-should-an-upgrade-cost/losing-power.jpg" alt="An upgrade that makes progress drop can make a player quit." width="1280" height="720" loading="lazy"></a><figcaption>An upgrade that makes progress drop can make a player quit.</figcaption></figure>
 <h2>How I made it work</h2>
 <p>I was a bit tired of currencies just being something you collect and spend, so I made a radical decision: players spend their multipliers to get upgrades.</p>
 <p>You generate Hydrogen with linked generators, automatically. A Core Fusion resets your Hydrogen and gives you Helium, Carbon, Oxygen or Neon. Each of these multiplies one of your generators and is also the currency for the Core Fusion upgrade tree. So an upgrade that doubles every generator becomes an optimization question: the same question I asked you at the start.</p>
+<figure class="post-fig" id="fig-currencies-multipliers"><a href="#lb-currencies-multipliers"><img src="../../assets/img/blog/what-should-an-upgrade-cost/currencies-multipliers.jpg" alt="Each Core Fusion currency multiplies a generator and pays for upgrades." width="1280" height="720" loading="lazy"></a><figcaption>Each Core Fusion currency multiplies a generator and pays for upgrades.</figcaption></figure>
 <p>Testing showed two problems:</p>
 <ul><li><strong>Loss aversion.</strong> Buying an upgrade only to find your power went down is very frustrating. This hit the casual players.</li><li><strong>Stacking.</strong> Instead of doing the mental math, some players saved the currency over many runs, turning a fun optimization puzzle into a boring grind.</li></ul>
 <p>The easy fix is to throw the mechanic out and do what everyone else does. But I had already borrowed the generator concept from Antimatter Dimensions, and if I was going to be proud of what I made, my prestige mechanics had to be different.</p>
 <p>So I added one rule: <strong>Core Fusion currency doesn't stack, it overwrites your current amount every time.</strong> That stopped stacking, and it also defused loss aversion: players could spend right before their next Core Fusion, making the upgrade effectively free because the currency was about to be replaced anyway. Casual players got a clear casual path, and because spending at the start of a run can still be optimal, optimizers got a path to greater efficiency.</p>
+<figure class="post-fig" id="fig-overwrite-fix"><a href="#lb-overwrite-fix"><img src="../../assets/img/blog/what-should-an-upgrade-cost/overwrite-fix.jpg" alt="New Core Fusion currency overwrites the old amount, which solved both problems." width="1280" height="720" loading="lazy"></a><figcaption>New Core Fusion currency overwrites the old amount, which solved both problems.</figcaption></figure>
 <p>A bonus: later layers can boost the player by changing this mechanic. Later in the game, buying an upgrade no longer subtracts from your multiplier, so you keep both. That's a much more interesting boost than a bigger number.</p>
 <p>The risk paid off. At release, reviews said things like "Once it clicks, it becomes really great", which told me the mechanic worked even though it was different from what people were used to.</p>
 <h2>Recap</h2>
 <p>We climbed the ladder from paying with simple currency, to time, taste, insight, the other option, and finally your own power.</p>
 <blockquote>You can experiment quite a bit with costs, as long as you respect the goals and needs of your target audience and are willing to adapt to them.</blockquote>
 <p>Would you ever make your players spend their multipliers? Let me know in the comments on the video.</p>
-        <p style="margin-top:28px"><a class="btn accent-red" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch the video on YouTube</a></p>
+        <p style="margin-top:28px"><a class="btn accent-red" href="https://www.youtube.com/watch?v=4bFJYaOv0Uw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch the video on YouTube</a></p>
       </article>
       <section class="card accent-purple">
         <div class="card-head"><img class="card-icon" src="../../assets/img/starburst/icon.png" alt="" width="40" height="40"><h2>See if I know what I'm talking about</h2></div>
@@ -82,10 +90,19 @@
       <span>&copy; 2026 Bolster Entertainment</span>
       <nav aria-label="Footer">
         <a href="../../privacy/index.html">Privacy policies</a>
-        <a href="#">YouTube</a>
         <a href="../../blog/index.html">Blog</a>
       </nav>
     </div>
   </footer>
+  <div class="lightbox" id="lb-helium-60"><a class="lb-close" href="#fig-helium-60" aria-label="Close"></a><a class="lb-x" href="#fig-helium-60" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/helium-60.jpg" alt="At 60 Helium: the upgrade gives ×32 and spending the Helium only costs ÷6." loading="lazy"></div>
+  <div class="lightbox" id="lb-helium-51"><a class="lb-close" href="#fig-helium-51" aria-label="Close"></a><a class="lb-x" href="#fig-helium-51" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/helium-51.jpg" alt="At 51 Helium the same upgrade leaves you slower than before." loading="lazy"></div>
+  <div class="lightbox" id="lb-cost-ladder"><a class="lb-close" href="#fig-cost-ladder" aria-label="Close"></a><a class="lb-x" href="#fig-cost-ladder" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/cost-ladder.jpg" alt="Six ways to pay for an upgrade, from safest to riskiest." loading="lazy"></div>
+  <div class="lightbox" id="lb-save-or-not"><a class="lb-close" href="#fig-save-or-not" aria-label="Close"></a><a class="lb-x" href="#fig-save-or-not" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/save-or-not.jpg" alt="Buy the small boost first, or save up for the big one?" loading="lazy"></div>
+  <div class="lightbox" id="lb-early-late"><a class="lb-close" href="#fig-early-late" aria-label="Close"></a><a class="lb-x" href="#fig-early-late" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/early-late.jpg" alt="An early boost and a late boost: every player buys both, in their own order." loading="lazy"></div>
+  <div class="lightbox" id="lb-insight-challenges"><a class="lb-close" href="#fig-insight-challenges" aria-label="Close"></a><a class="lb-x" href="#fig-insight-challenges" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/insight-challenges.jpg" alt="A challenge can turn a passed-over upgrade into the missing puzzle piece." loading="lazy"></div>
+  <div class="lightbox" id="lb-exclusive-line"><a class="lb-close" href="#fig-exclusive-line" aria-label="Close"></a><a class="lb-x" href="#fig-exclusive-line" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/exclusive-line.jpg" alt="Pick one line of upgrades and the other one locks." loading="lazy"></div>
+  <div class="lightbox" id="lb-losing-power"><a class="lb-close" href="#fig-losing-power" aria-label="Close"></a><a class="lb-x" href="#fig-losing-power" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/losing-power.jpg" alt="An upgrade that makes progress drop can make a player quit." loading="lazy"></div>
+  <div class="lightbox" id="lb-currencies-multipliers"><a class="lb-close" href="#fig-currencies-multipliers" aria-label="Close"></a><a class="lb-x" href="#fig-currencies-multipliers" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/currencies-multipliers.jpg" alt="Each Core Fusion currency multiplies a generator and pays for upgrades." loading="lazy"></div>
+  <div class="lightbox" id="lb-overwrite-fix"><a class="lb-close" href="#fig-overwrite-fix" aria-label="Close"></a><a class="lb-x" href="#fig-overwrite-fix" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-cost/overwrite-fix.jpg" alt="New Core Fusion currency overwrites the old amount, which solved both problems." loading="lazy"></div>
 </body>
 </html>

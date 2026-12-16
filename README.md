@@ -21,11 +21,41 @@ All links are relative, so the site works both at `https://<user>.github.io/<rep
 
 ## Still placeholder
 
-- Store links on both game pages (`href="#"` on the Steam / Google Play / App Store buttons)
-- YouTube links on every blog post, and the channel link in every footer
-- Privacy policy text (lorem ipsum)
-- StarBurst Incremental key art, video thumbnails, trailers, and the empty screenshot slots (black boxes)
-- The studio "About" text on the home page
+- Store links: Google Play and App Store for StarBurst Incremental, and all three for Vitae Ascensus (shown as tiles without a link)
+- Vitae Ascensus trailers (PC and mobile) and mobile screenshots ("coming soon" for now)
+- The video for "How do you structure a prestige layer?" (the post shows "video coming soon")
+- The YouTube channel link (the footer link is hidden until there is one)
+- Vitae Ascensus privacy policies (listed as "coming soon")
+
+## Privacy policies
+
+The StarBurst Incremental policies are word-for-word copies of the ones on starburstidle.com
+(`steam-privacy-policy.html`, `index.html` for Google Play and `ios-privacy-policy.html` in the StarBurstIdle repo).
+When one of those changes, update the copy here too.
+
+## Videos
+
+Videos are a YouTube thumbnail with a play button:
+
+```html
+<a class="trailer yt" href="https://www.youtube.com/watch?v=VIDEO_ID" data-yt="VIDEO_ID" data-title="Name trailer" aria-label="Play Name trailer"><img src="https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg" alt="" loading="lazy"><span class="yt-play">…</span></a>
+```
+
+To add one, copy an existing block (for example the StarBurst trailer) over the black `placeholder` box and change the
+video id in all three places. Add `tall` to the class for a vertical video (a YouTube Short).
+
+`assets/js/video.js` swaps in the YouTube player on click when the site is online. Opened straight from disk, YouTube
+refuses to play embedded videos ("Error 153"), so there the click opens the video on YouTube instead.
+
+## Blog images
+
+Images for a post live in `assets/img/blog/<post>/`. In the post they are a captioned figure:
+
+```html
+<figure class="post-fig" id="fig-NAME"><a href="#lb-NAME"><img src="../../assets/img/blog/POST/NAME.jpg" alt="Caption" loading="lazy"></a><figcaption>Caption</figcaption></figure>
+```
+
+Clicking one opens a CSS-only lightbox: a matching `<div class="lightbox" id="lb-NAME">` block at the bottom of the page.
 
 ## Adding a blog post
 

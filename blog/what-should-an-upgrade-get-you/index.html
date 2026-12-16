@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0c151d">
   <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/video.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -27,41 +28,48 @@
         <div class="label">Incremental game design</div>
         <h1>What should an upgrade get you?</h1>
         <div class="meta"><time datetime="2026-10-31">31 October 2026</time><span>By Bolster Entertainment</span></div>
-        <a class="video-link" href="#" aria-label="Watch this video on YouTube">
-          <div class="placeholder"></div>
-          <div class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span></div>
-        </a>
+        <a class="video-embed yt" href="https://www.youtube.com/watch?v=qZ1CMh434BA" data-yt="qZ1CMh434BA" data-title="What should an upgrade get you?" aria-label="Play What should an upgrade get you?"><img src="https://i.ytimg.com/vi/qZ1CMh434BA/hqdefault.jpg" alt="" loading="lazy"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span></a>
 <p>I thought I was being clever, but my players thought it was a chore.</p>
 <p>As an indie incremental game developer, I have added upgrades that break the rules in this post. This first example is a little complex, so stick with me.</p>
 <h2>The upgrade I was proud of</h2>
 <p>In StarBurst Incremental, the player automatically collects Hydrogen and resets it to get four currencies from the Core Fusion layer, which they need to perform a StarBurst. The currencies from a StarBurst could then improve the yield of one of the four Core Fusion currencies in the next run.</p>
+<figure class="post-fig" id="fig-core-fusion-loop"><a href="#lb-core-fusion-loop"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/core-fusion-loop.jpg" alt="Hydrogen resets into four Core Fusion currencies, which you need for a StarBurst." width="1280" height="720" loading="lazy"></a><figcaption>Hydrogen resets into four Core Fusion currencies, which you need for a StarBurst.</figcaption></figure>
 <p>I considered a 25% increase in one of those currencies a huge improvement. Hydrogen had diminishing returns on Core Fusion currencies, so the last 20% was much harder to get than the 20% before it. And you spent Core Fusion currencies on upgrades along the way, so the bonus would help there too.</p>
+<figure class="post-fig" id="fig-diminishing-returns"><a href="#lb-diminishing-returns"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/diminishing-returns.jpg" alt="Diminishing returns: the last 20% takes much more Hydrogen than the 20% before it." width="1280" height="720" loading="lazy"></a><figcaption>Diminishing returns: the last 20% takes much more Hydrogen than the 20% before it.</figcaption></figure>
 <p>Mathematically I was right, and I felt pretty smart about it. Then my players brought me back to reality: it felt like a chore, and the improvement was way too small.</p>
 <p>To figure out what went wrong, we first need to answer a different question.</p>
 <h2>What should an upgrade get you?</h2>
 <p>I'll get straight to the point: <strong>in an incremental game, an upgrade needs to change the pace in a significant way.</strong></p>
+<figure class="post-fig" id="fig-significant-pace"><a href="#lb-significant-pace"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/significant-pace.jpg" alt="An upgrade has to change the pace in a significant way." width="1280" height="720" loading="lazy"></a><figcaption>An upgrade has to change the pace in a significant way.</figcaption></figure>
 <p>You often reset a whole layer to earn the points for an upgrade, and then build up again. If the new run doesn't feel any different from the last one, what was the point?</p>
 <p>Two things make a reset feel different from the one before it.</p>
 <p><strong>Visible progress.</strong> This is the first and most important. A milestone that was hard to reach in the last run should now be easier.</p>
 <p><strong>Knowledge.</strong> If the player knows how the game works and what changed, they can work out that things are faster now, and in which part of the game. That changes how they perceive the reset, and gives them something to do while the game does its work.</p>
+<figure class="post-fig" id="fig-two-aspects"><a href="#lb-two-aspects"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/two-aspects.jpg" alt="Two things make a reset feel different: visible progress and knowledge." width="1280" height="720" loading="lazy"></a><figcaption>Two things make a reset feel different: visible progress and knowledge.</figcaption></figure>
 <p>A large part of the fun is picking an upgrade, predicting its impact, and observing the difference. If there is no difference, the fun is gone. If you couldn't predict the effect but do observe it, you learn something about the game and the fun is still intact. That's why visible progress matters more than being able to predict the effect.</p>
 <p>There's also optimization. Some players are happy with any progress, but a significant group wants to find the best path. They constantly form theories about your upgrades and test them. If a test has no visible result, the fun is gone.</p>
 <p>Say you have chained generators. An upgrade that doubles their output is significant: the player expects things to go twice as fast, which isn't much with numbers this big. Then, during the run, they discover that because the generators feed each other, the game actually sped up 32 times. They had fun because progress increased, and they learned something about the system that they'll carry into future decisions.</p>
+<figure class="post-fig" id="fig-times-32"><a href="#lb-times-32"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/times-32.jpg" alt="Five chained generators that each double: 2×2×2×2×2 = 32 times faster." width="1280" height="720" loading="lazy"></a><figcaption>Five chained generators that each double: 2×2×2×2×2 = 32 times faster.</figcaption></figure>
 <h2>So how big should the change be?</h2>
 <p>Change too much and your layer won't last long. Change too little and players feel cheated. You have to stay aware of this balance constantly.</p>
+<figure class="post-fig" id="fig-balance"><a href="#lb-balance"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/balance.jpg" alt="Change too much, and the layer is over before the player gets to enjoy it." width="1280" height="720" loading="lazy"></a><figcaption>Change too much, and the layer is over before the player gets to enjoy it.</figcaption></figure>
 <p>You might think: I'll just change a lot every time and add a new layer whenever I need one, because my creativity is endless. Even if that's true (I doubt it), your players might not appreciate it. This balance isn't only between a developer's laziness and a player's insatiable hunger. It's also about getting the player to care about the layer in the first place. If they know a new layer unlocks in an hour or two, they'll never savour the current one.</p>
 <p>Changing too little is exactly the mistake I made.</p>
 <h2>Back to my StarBurst upgrade</h2>
 <p>I thought I had ticked both boxes: the player knew why it was an improvement, and the increase was significant. But I was so deep inside my own game's logic that it did neither.</p>
 <p><strong>Assumption 1: the player knew it was an improvement.</strong> Having written all the code and tested it endlessly, it was obvious to me. But for a player relaxing with a casual game on their phone, it's hard to spot the diminishing returns of Core Fusion and then deduce that a small yield multiplier matters. Box not ticked. That can be survived, as long as the next box is ticked.</p>
+<figure class="post-fig" id="fig-assumption-1"><a href="#lb-assumption-1"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/assumption-1.jpg" alt="What I knew as the developer, and what a player relaxing with their phone sees." width="1280" height="720" loading="lazy"></a><figcaption>What I knew as the developer, and what a player relaxing with their phone sees.</figcaption></figure>
 <p><strong>Assumption 2: the increase was significant.</strong> Did it let people buy some upgrades faster? Yes. Did it meet one of the StarBurst requirements faster? Yes. But what is the player's goal after their first StarBurst? To do their second StarBurst, faster. And I had overlooked that the three other requirements weren't reduced at all. The player's real goal didn't get easier in any visible way.</p>
+<figure class="post-fig" id="fig-assumption-2"><a href="#lb-assumption-2"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/assumption-2.jpg" alt="One currency got +25%, but the other StarBurst requirements didn&#x27;t change." width="1280" height="720" loading="lazy"></a><figcaption>One currency got +25%, but the other StarBurst requirements didn't change.</figcaption></figure>
 <blockquote>A milestone that was hard to get in the last run should now be easier.</blockquote>
 <p>On paper my upgrade was significant. For the player's real goal, it wasn't.</p>
+<figure class="post-fig" id="fig-on-paper"><a href="#lb-on-paper"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/on-paper.jpg" alt="On paper: +25%. For the real goal: no change." width="1280" height="720" loading="lazy"></a><figcaption>On paper: +25%. For the real goal: no change.</figcaption></figure>
 <h2>The fix</h2>
 <p>The reasoning was complex, but the fix was simple. I combined the four upgrades into one, so all Core Fusion currencies got the boost at the same time, and I significantly reduced the cost. Even though most players wouldn't understand why a "mere" 25% was significant, they would feel it in their next reset.</p>
+<figure class="post-fig" id="fig-easy-fix"><a href="#lb-easy-fix"><img src="../../assets/img/blog/what-should-an-upgrade-get-you/easy-fix.jpg" alt="The fix: +25% for all four currencies at once, for a much lower cost." width="1280" height="720" loading="lazy"></a><figcaption>The fix: +25% for all four currencies at once, for a much lower cost.</figcaption></figure>
 <p>It worked, and people enjoyed this layer more. Just as important, I learned a valuable lesson:</p>
 <blockquote>An upgrade is not significant because the math says so. It is significant when the player feels it on the way to their next goal.</blockquote>
-        <p style="margin-top:28px"><a class="btn accent-red" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch the video on YouTube</a></p>
+        <p style="margin-top:28px"><a class="btn accent-red" href="https://www.youtube.com/watch?v=qZ1CMh434BA"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch the video on YouTube</a></p>
       </article>
       <section class="card accent-purple">
         <div class="card-head"><img class="card-icon" src="../../assets/img/starburst/icon.png" alt="" width="40" height="40"><h2>See if I know what I'm talking about</h2></div>
@@ -77,10 +85,19 @@
       <span>&copy; 2026 Bolster Entertainment</span>
       <nav aria-label="Footer">
         <a href="../../privacy/index.html">Privacy policies</a>
-        <a href="#">YouTube</a>
         <a href="../../blog/index.html">Blog</a>
       </nav>
     </div>
   </footer>
+  <div class="lightbox" id="lb-core-fusion-loop"><a class="lb-close" href="#fig-core-fusion-loop" aria-label="Close"></a><a class="lb-x" href="#fig-core-fusion-loop" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/core-fusion-loop.jpg" alt="Hydrogen resets into four Core Fusion currencies, which you need for a StarBurst." loading="lazy"></div>
+  <div class="lightbox" id="lb-diminishing-returns"><a class="lb-close" href="#fig-diminishing-returns" aria-label="Close"></a><a class="lb-x" href="#fig-diminishing-returns" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/diminishing-returns.jpg" alt="Diminishing returns: the last 20% takes much more Hydrogen than the 20% before it." loading="lazy"></div>
+  <div class="lightbox" id="lb-significant-pace"><a class="lb-close" href="#fig-significant-pace" aria-label="Close"></a><a class="lb-x" href="#fig-significant-pace" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/significant-pace.jpg" alt="An upgrade has to change the pace in a significant way." loading="lazy"></div>
+  <div class="lightbox" id="lb-two-aspects"><a class="lb-close" href="#fig-two-aspects" aria-label="Close"></a><a class="lb-x" href="#fig-two-aspects" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/two-aspects.jpg" alt="Two things make a reset feel different: visible progress and knowledge." loading="lazy"></div>
+  <div class="lightbox" id="lb-times-32"><a class="lb-close" href="#fig-times-32" aria-label="Close"></a><a class="lb-x" href="#fig-times-32" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/times-32.jpg" alt="Five chained generators that each double: 2×2×2×2×2 = 32 times faster." loading="lazy"></div>
+  <div class="lightbox" id="lb-balance"><a class="lb-close" href="#fig-balance" aria-label="Close"></a><a class="lb-x" href="#fig-balance" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/balance.jpg" alt="Change too much, and the layer is over before the player gets to enjoy it." loading="lazy"></div>
+  <div class="lightbox" id="lb-assumption-1"><a class="lb-close" href="#fig-assumption-1" aria-label="Close"></a><a class="lb-x" href="#fig-assumption-1" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/assumption-1.jpg" alt="What I knew as the developer, and what a player relaxing with their phone sees." loading="lazy"></div>
+  <div class="lightbox" id="lb-assumption-2"><a class="lb-close" href="#fig-assumption-2" aria-label="Close"></a><a class="lb-x" href="#fig-assumption-2" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/assumption-2.jpg" alt="One currency got +25%, but the other StarBurst requirements didn&#x27;t change." loading="lazy"></div>
+  <div class="lightbox" id="lb-on-paper"><a class="lb-close" href="#fig-on-paper" aria-label="Close"></a><a class="lb-x" href="#fig-on-paper" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/on-paper.jpg" alt="On paper: +25%. For the real goal: no change." loading="lazy"></div>
+  <div class="lightbox" id="lb-easy-fix"><a class="lb-close" href="#fig-easy-fix" aria-label="Close"></a><a class="lb-x" href="#fig-easy-fix" aria-label="Close">&times;</a><img src="../../assets/img/blog/what-should-an-upgrade-get-you/easy-fix.jpg" alt="The fix: +25% for all four currencies at once, for a much lower cost." loading="lazy"></div>
 </body>
 </html>

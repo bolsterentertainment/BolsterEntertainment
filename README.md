@@ -13,6 +13,7 @@ folders (`games/starburst-incremental/`, not `.../index.html`), so opening the f
 | `games/<game>/` | Game pages (`vitae-ascensus`, `starburst-incremental`) |
 | `blog/`, `blog/<post>/` | Blog list and posts |
 | `privacy/<game>/<platform>/` | Privacy policies (`steam`, `google-play`, `app-store`) |
+| `support/<game>/` | Support pages (email, plus Discord and Reddit for StarBurst Incremental) |
 | `assets/css/style.css` | All styling |
 
 ## Deploying

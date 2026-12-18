@@ -29,7 +29,7 @@ All links are relative, so the site works both at `https://<user>.github.io/<rep
 - Vitae Ascensus trailers (PC and mobile) and mobile screenshots ("coming soon" for now)
 - The video for "How do you structure a prestige layer?" (the post shows "video coming soon")
 - The YouTube channel link (the footer link is hidden until there is one)
-- Vitae Ascensus Steam and App Store privacy policies and App Store data deletion instructions (listed as "coming soon"; the Google Play policy and deletion page are done)
+- Vitae Ascensus Steam privacy policy and App Store data deletion instructions (listed as "coming soon"; the Google Play and App Store policies and the Google Play deletion page are done)
 
 ## Privacy policies
 

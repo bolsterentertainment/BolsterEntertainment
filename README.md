@@ -34,8 +34,7 @@ All links are relative, so the site works both at `https://<user>.github.io/<rep
 ## Privacy policies
 
 The StarBurst Incremental privacy policies and data deletion instructions on this site are the current versions.
-They started as copies of the pages on starburstidle.com (the StarBurstIdle repo), with Tenjin removed, and this site
-replaces that one. The data deletion instructions are at `privacy/starburst-incremental/<google-play|app-store>/delete-data/`.
+The data deletion instructions are at `privacy/starburst-incremental/<google-play|app-store>/delete-data/`.
 
 ## Videos
 
